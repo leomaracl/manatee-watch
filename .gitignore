@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data lake (dados locais não vão pro repositório)
+data/**
+!data/**/
+!data/**/.gitkeep
