@@ -28,6 +28,14 @@ src/         # ETL code
 tests/       # automated tests
 ```
 
+## Data sources
+
+- **GBIF – Florida Manatee Mortality 1974–2020** (FWC, via OBIS-SEAMAP)
+  GBIF.org (9 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.d2kvxy
+  License: CC BY-NC 4.0
+- **FWC – Manatee Carcass Recovery Locations in Florida** (ArcGIS REST, MapServer/32)
+  Florida Fish and Wildlife Conservation Commission. Ingested by `src/ingestion/fwc_carcass.py`.
+
 ## Roadmap
 - [x] Project setup with Docker + PySpark
 - [ ] Bronze ingestion of FWC mortality data
